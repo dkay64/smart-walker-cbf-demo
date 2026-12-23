@@ -40,7 +40,8 @@ def cbf_filter(v_user, d, d_min=D_MIN, tau=TAU):
         tau: time constant, s. Must be greater than 0.
 
     Returns:
-        The speed closest to v_user that satisfies the CBF condition, m/s.
+        v_user, capped at the CBF speed limit, m/s. If d < d_min the cap is 0:
+        the robot stops instead of reversing into the user, who can still back away.
     """
     v_max = (d - d_min) / tau  # fastest approach speed the CBF condition allows
-    return min(v_user, v_max)  # keep the user's speed unless it is over the limit
+    return min(v_user, max(v_max, 0.0))  # cap the user's speed; never command reverse ourselves

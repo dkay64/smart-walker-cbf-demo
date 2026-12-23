@@ -13,7 +13,7 @@ CASES = [
     (0.5, 0.6, 0.2, "close: limited"),
     (0.1, 0.6, 0.1, "already slow enough: unchanged"),
     (-0.3, 0.3, -0.3, "backing away: unchanged"),
-    (0.5, 0.3, -0.1, "closer than d_min: told to back up"),
+    (0.5, 0.3, 0.0, "closer than d_min: stop, do not reverse"),
 ]
 
 
