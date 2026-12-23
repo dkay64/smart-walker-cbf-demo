@@ -1,0 +1,17 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>walker_cbf</name>
+  <version>0.1.0</version>
+  <description>CBF safety filter that slows a robot smoothly near obstacles</description>
+  <maintainer email="115671681+dkay64@users.noreply.github.com">Dhruv Kesavarap</maintainer>
+  <license>MIT</license>
+
+  <exec_depend>rclpy</exec_depend>
+  <exec_depend>geometry_msgs</exec_depend>
+  <exec_depend>sensor_msgs</exec_depend>
+  <exec_depend>python3-numpy</exec_depend>
+
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>
