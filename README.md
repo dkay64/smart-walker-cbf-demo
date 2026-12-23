@@ -2,6 +2,8 @@
 
 A ROS 2 node that slows a robot down smoothly as it gets close to an obstacle, using a control barrier function (CBF). It's a small simulation demo for a smart walker project.
 
+![Two Gazebo runs side by side: with the CBF filter the robot stops before the wall, without it the robot drives into the wall](media/cbf_vs_no_filter.gif)
+
 ## How it works
 
 The node takes the user's speed command and limits it based on `d`, the distance to the nearest obstacle ahead:
